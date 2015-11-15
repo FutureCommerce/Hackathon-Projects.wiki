@@ -4,6 +4,10 @@
 
 > The event web address is: http://FutureCommerce.CIVICS.com 
 
+# What if I have a urgent issue?
+
+> Please let us know by pulling an [issue ticket](https://github.com/FutureCommerce/Hackathon-Projects/issues/new) and anybody on the organizing team will be able to address the issue or elevate it as needed. 
+
 # Joining and Participating
 
 ### How do I signup for this event? 
