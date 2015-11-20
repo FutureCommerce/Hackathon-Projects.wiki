@@ -13,6 +13,8 @@ Why not use blockchain for PUID transactions.  This is similar to what Honduras 
 
 * See: http://www.reso.org/puid-workgroup
 
+### REQUIRED READING
+
 * https://reso.memberclicks.net/assets/Members_only/PUID/puid_formation_2014-01-21.pdf
 
 ### Context on PUID:
