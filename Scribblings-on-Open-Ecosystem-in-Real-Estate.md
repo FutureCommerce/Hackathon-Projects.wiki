@@ -17,29 +17,29 @@ Why not use blockchain for PUID transactions.  This is similar to what Honduras 
 
 ### Context on PUID:
 
-CALL TO ACTION
+### CALL TO ACTION
 
 WORKING GROUPS
 RESO:  Real Estate Standards Organization
 Property Unique Identifier (PUID) Work Group
-Recent conference overviews
-RESO 2015 Fall Conference
-http://clareity.com/reso-2015-fall-conference/
+RESO 2015 Fall Conference overview
 
 Excerpt:  
 
 ​Mark Lesswing also suggested we look at the financial industry’s use of block chaining, and employ it as a PUID mechanism; this approach is used in Honduras and could be used not only to identify a property but also to track its history.
 
+http://clareity.com/reso-2015-fall-conference/
+
 BACKGROUND
 
-BLOCKCHAIN & REAL ESTATE
+## BLOCKCHAIN & REAL ESTATE
 How Bitcoin Technology Could Make Home Buying Hassle-Free (06/15)
 http://bit.ly/BitcoinRE
 Exceprt:
 
 "​Real estate tops the list of industries that block chain could disrupt" - Matt Weiss, @IdeoFutures  
 
-​PUID RIVALS?
+​## PUID RIVALS?
 
 NAHB Calls for Broad Reform of Appraisal System (02/12/13)
 http://www.mortgagenewsdaily.com/02212013_appaisals_nahb.asp
@@ -52,12 +52,12 @@ http://bit.ly/DitchMLS
 
 + + +
 
-EMERGING TRENDS
+## EMERGING TRENDS
 
 Why Realtors Want to Sell You a Smart Home
 http://fortune.com/2015/11/13/realtors-smart-home/?xid=gn_editorspicks
 
-STAKEHOLDERS / KEY PLAYERS
+## STAKEHOLDERS / KEY PLAYERS
 
 National Association of Realtors
 @CRTLabs
