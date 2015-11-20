@@ -17,14 +17,48 @@ Why not use blockchain for PUID transactions.  This is similar to what Honduras 
 
 ### Context on PUID:
 
-Mark Lesswing (CTO for Realtors) also suggested we look at the financial industry’s use of block chaining, and employ it as a PUID mechanism; this approach is used in Honduras and could be used not only to identify a property but also to track its history.
+CALL TO ACTION
 
+WORKING GROUPS
+RESO:  Real Estate Standards Organization
+Property Unique Identifier (PUID) Work Group
+Recent conference overviews
+RESO 2015 Fall Conference
 http://clareity.com/reso-2015-fall-conference/
 
-### RESO / Real Estate Standards Organization:
+Excerpt:  
 
-EXCERPT:
+​Mark Lesswing also suggested we look at the financial industry’s use of block chaining, and employ it as a PUID mechanism; this approach is used in Honduras and could be used not only to identify a property but also to track its history.
 
-Mark Lesswing (CTO for Realtors) also suggested we look at the financial industry’s use of block chaining, and employ it as a PUID mechanism; this approach is used in Honduras and could be used not only to identify a property but also to track its history.
+BACKGROUND
 
-http://clareity.com/reso-2015-fall-conference/
+BLOCKCHAIN & REAL ESTATE
+How Bitcoin Technology Could Make Home Buying Hassle-Free (06/15)
+http://bit.ly/BitcoinRE
+Exceprt:
+
+"​Real estate tops the list of industries that block chain could disrupt" - Matt Weiss, @IdeoFutures  
+
+​PUID RIVALS?
+
+NAHB Calls for Broad Reform of Appraisal System (02/12/13)
+http://www.mortgagenewsdaily.com/02212013_appaisals_nahb.asp
+Excerpt:
+​
+​NAHB says that U.S. real estate is the largest asset class in the world and it is astounding that so little is known about it, especially in real time.  A modern real estate data infrastructure must include mandatory registry of all real property with a unique identifier and a single data standard.  NAHB recommends the development of a "real estate data superhighway" that would consist of the following entities... 
+
+Does NAHB Want to Ditch MLSs?
+http://bit.ly/DitchMLS
+
++ + +
+
+EMERGING TRENDS
+
+Why Realtors Want to Sell You a Smart Home
+http://fortune.com/2015/11/13/realtors-smart-home/?xid=gn_editorspicks
+
+STAKEHOLDERS / KEY PLAYERS
+
+National Association of Realtors
+@CRTLabs
+https://twitter.com/CRTlabs
