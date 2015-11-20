@@ -39,7 +39,7 @@ Exceprt:
 
 "​Real estate tops the list of industries that block chain could disrupt" - Matt Weiss, @IdeoFutures  
 
-​##  PUID RIVALS?
+PUID RIVAL(S)?
 
 NAHB Calls for Broad Reform of Appraisal System (02/12/13)
 http://www.mortgagenewsdaily.com/02212013_appaisals_nahb.asp
