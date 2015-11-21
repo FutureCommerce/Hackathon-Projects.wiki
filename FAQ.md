@@ -1,5 +1,8 @@
 **Frequently Asked Questions**
 
+![unnamed](https://cloud.githubusercontent.com/assets/2357755/11317257/e3e1d412-8ff5-11e5-9283-59904b802787.jpg)
+**WELCOME**
+
 # What is the [Event Web Address](http://FutureCommerce.CIVICS.com)? 
 
 > The event web address is: http://FutureCommerce.CIVICS.com 
