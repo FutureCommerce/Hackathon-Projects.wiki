@@ -1,7 +1,7 @@
 # Future Commerce Idea for Open Ecosystem in Real Estate
 
 # Intro and Overview Slides
-https://drive.google.com/file/d/0BwdV2Hm3cQBCMlpGVEdiVE1WOWc/view?usp=sharing
+http://bit.ly/BlockREHackSlides1
 
 ## Good Idea: Use Blockchain for the PUID
 
