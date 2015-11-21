@@ -1,4 +1,4 @@
-The following innovative proposal was made by Law Professor Joshua Fairfield in a law review article simply titled "BITPROPERTY".  
+The following innovative proposal was made by Law Professor Joshua Fairfield in a [law review article simply titled "BITPROPERTY"](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwiTg_2LzKDJAhXHGD4KHc7kDIgQFggdMAA&url=http%3A%2F%2Flawreview.usc.edu%2Fwp-content%2Fuploads%2Ffairfield-online.pdf&usg=AFQjCNFz13lg1MEEVKiJkIj8beiSgIxvQQ&bvm=bv.108194040,d.eWE).  
 
 **Query:**  Is prototype of a property protocol along the lines described by Professor Fairfield an achievable, valuable and desirable hackathon project? Would the this approach in simplify and streamline the legal dimension of bitcoin and other blockchain oriented contracting practices?
 
