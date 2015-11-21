@@ -20,7 +20,7 @@
 
 ### When is the event happening?
 
-> This event is happening from November 20 - 22, 2015.  Please consult the [Program Schedule](http://futurecommerce.civics.com/program.html) for the most up to date published calendar of sessions and other activities.  
+> This event is happening from November 20 - 22, 2015.  Please consult the [Program Schedule](https://github.com/FutureCommerce/Hackathon/wiki) for the most up to date published calendar of sessions and other activities.  
 
 # What is the FutureCommerce Hackathon and Unconference? 
 
