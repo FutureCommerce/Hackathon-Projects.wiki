@@ -67,8 +67,5 @@
 # Unasked Questions?
 
 ### What if I don't see my question asked here?  
-(AKA "What if I have a problem" or "What if I need help") 
 
-> Pull and [Issue Ticket Here](https://github.com/FutureCommerce/Hackathon/issues/new) to pose new/different questions and/or better answers than those already offered above.  Once the issue is added to our [event GitHub repository issues tracker system](https://github.com/FutureCommerce/Hackathon/issues), one of the organizers (or perhaps one of the very active participants) can more quickly and effectively respond.
-
-> Alternatively, if you are really **that** curious, you could consult the "Unfrequently Asked Questions" (aka "[Unasked Question](https://github.com/FutureCommerce/Hackathon/wiki/UFQ)") compendium, lurking in one of our little known Wiki pages...
+> Create an [Issue Ticket Here](https://github.com/FutureCommerce/Hackathon/issues/new) to pose new/different questions and/or better answers than those already offered above.  Once the issue is added to our [event GitHub repository issues tracker system](https://github.com/FutureCommerce/Hackathon/issues), one of the organizers (or perhaps one of the very active participants) can more quickly and effectively respond.
