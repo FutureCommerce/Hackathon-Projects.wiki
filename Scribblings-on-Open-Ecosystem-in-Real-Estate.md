@@ -46,6 +46,8 @@ Exceprt:
 
 PUID RIVAL(S)?
 
+http://www.eccma.org/ECCMAstandards/
+
 NAHB Calls for Broad Reform of Appraisal System (02/12/13)
 http://www.mortgagenewsdaily.com/02212013_appaisals_nahb.asp
 Excerpt:
